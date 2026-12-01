@@ -55,6 +55,6 @@ python vengeance.py
 ```
 
 
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/vengeance_bot&type=Date)](https://star-history.com/#Iankulani/vengeance_bot&Date)
