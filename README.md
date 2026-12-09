@@ -41,7 +41,6 @@ Cybersecurity students gain hands-on access to:
 
 * Log correlation exercises against SIEM outputs
 
-
 # How to clone the repo
 
 ```bash
