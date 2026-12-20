@@ -1,6 +1,6 @@
 # vengeance_bot
 
-<img width="568" height="568" alt="venge" src="https://github.com/user-attachments/assets/31121126-d39a-4825-a88b-50bb5feacf09" />
+<img width="360" height="360" alt="venge" src="https://github.com/user-attachments/assets/31121126-d39a-4825-a88b-50bb5feacf09" />
 
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/vengeance_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/vengeance_bot/stargazers)
